@@ -11,3 +11,14 @@
 1. nguyễn tuấn phong
 1. vũ văn tuấn
 1. trịnh văn thuận
+1. thứ 4 này sẽ tập trung các kỹ năng sử dụng 
+1. composer.json
+1. php artisan make:controller
+1. php artisan make table migrate
+1. php artisan db seeder
+1. controller
+1. view blade ... 
+1. Chủ nhật 
+1. lambda
+1. closure
+
