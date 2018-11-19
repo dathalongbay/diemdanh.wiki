@@ -7,7 +7,7 @@
 1. Tạ văn chúc
 1. Bùi quốc hưng
 # 19.11
-nguyễn hoàng dương
-nguyễn tuấn phong
-vũ văn tuấn
-trịnh văn thuận
+1. nguyễn hoàng dương
+1. nguyễn tuấn phong
+1. vũ văn tuấn
+1. trịnh văn thuận
