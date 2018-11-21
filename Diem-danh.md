@@ -18,7 +18,15 @@
 1. php artisan db seeder
 1. controller
 1. view blade ... 
-1. Chủ nhật 
+1. Chủ nhật ( 25.11 )
 1. lambda
 1. closure
+1. namespace
+1. composer ( composer.json , composer.lock , composer autoload ) 
+1. depedency injections 
+1. Thu 4 (28.11)
+route
+controller
+blade
+
 
