@@ -36,5 +36,13 @@ blade
 1. nguyễn tuấn phong
 1. nguyễn trí bảo
 1. mai văn tuân
-
+# CN 
+# namespace
+# trait
+# thư 4
+# Depedency injection 
+# lambda 
+# closure 
+# CN
+# composer 
 
